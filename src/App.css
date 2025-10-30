@@ -1,0 +1,115 @@
+/* src/App.css */
+
+/* Genel Kart Stili (Dünkü gibi) */
+.card {
+  background-color: #2f2f2f;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+}
+.card h2 {
+  margin-top: 0;
+  color: #61dafbaa; /* React yeşili */
+}
+
+/* Nivel 1, Görev 1: Buton Stilleri */
+.btn {
+  padding: 0.75em 1.2em;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  font-size: 1em;
+  transition: background-color 0.3s, color 0.3s;
+}
+.btn-inactivo {
+  background-color: #6c757d; /* Gri */
+  color: white;
+}
+.btn-activo {
+  background-color: #28a745; /* Yeşil */
+  color: white;
+}
+
+
+/* Nivel 1, Görev 2: Kutu Stilleri */
+.caja {
+  width: 250px;
+  height: 250px;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  /* Yumuşak geçişler için */
+  transition: background-color 0.3s, border 0.3s;
+  
+  /* Başlangıç stilleri */
+  background-color: #f0f0f0;
+  color: #1a1a1a;
+  border: 5px solid transparent; /* Başlangıçta şeffaf çerçeve */
+}
+.caja.hovered {
+  background-color: #a7d8ff; /* Açık Mavi */
+}
+.caja.clicked {
+  border: 5px solid #ff6b6b; /* Kırmızı Çerçeve */
+}
+
+/* Ayırıcı */
+hr {
+  border: none;
+  border-top: 1px solid #444;
+  margin: 2rem 0;
+}
+
+/* Nivel 2, Görev 1: Bağımsız Liste Elemanı */
+.item {
+  list-style: none;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: #444;
+  color: #fff;
+  border-left: 5px solid #6c757d; /* Gri */
+}
+.item.item-clicked {
+  background-color: #28a745; /* Yeşil */
+  color: white;
+  text-decoration: line-through;
+  border-left: 5px solid #74f7c6; /* Parlak Yeşil */
+}
+
+/* Nivel 2, Görev 2: Hover Efektli Liste */
+.lista-hover {
+  list-style-type: square;
+  padding-left: 20px;
+  /* Geçiş (transition) buradadır! */
+  transition: font-size 0.3s, color 0.3s;
+  
+  /* Başlangıç stilleri (state 'false') */
+  font-size: 1em;
+  color: #ccc;
+}
+.lista-hover.lista-hover-activa {
+  /* Bitiş stilleri (state 'true') */
+  font-size: 1.25em;
+  color: #a7d8ff; /* Mavi */
+}
+
+/* Nivel 2, Görev 3: Büyüyebilen Liste */
+.lista-resizable {
+  list-style-type: decimal;
+  padding-left: 20px;
+  transition: font-size 0.3s;
+  
+  /* Başlangıç (state 'false') */
+  font-size: 1em;
+  margin-top: 1rem;
+}
+.lista-resizable.lista-grande {
+  /* Bitiş (state 'true') */
+  font-size: 1.5em;
+}
